@@ -1,0 +1,9 @@
+{
+  "name": "LiftLog Workout Tracker",
+  "short_name": "LiftLog",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d0f11",
+  "theme_color": "#101214",
+  "description": "Personal workout logging and progression tracker"
+}
