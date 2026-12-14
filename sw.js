@@ -1,4 +1,4 @@
-const CACHE = 'liftlog-v7';
+const CACHE = 'liftlog-v8';
 const FILES = ['./', './index.html', './manifest.webmanifest'];
 
 self.addEventListener('install', event => {
